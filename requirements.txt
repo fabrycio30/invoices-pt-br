@@ -1,0 +1,4 @@
+paddleocr
+PyMuPDF
+pillow
+python-dateutil

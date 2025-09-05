@@ -1,0 +1,30 @@
+{
+  "arquivo_original": "OK NF 438 TAC VIRTU ok.pdf",
+  "processado_em": "2025-08-26T01:06:03.268420",
+  "emissor": {
+    "nome": "Nome/Razão Social",
+    "cnpj": "",
+    "endereco": "VIRTU GNL S.A",
+    "telefone": "",
+    "email": "",
+    "cep": "65870-000"
+  },
+  "cliente": {
+    "nome": "VIRTU GNL S.A",
+    "cnpj": "",
+    "endereco": ""
+  },
+  "numero_nota": "",
+  "data_emissao": "11/07/2025",
+  "financeiro": {
+    "honorarios": 0.0,
+    "irrf": 0.0,
+    "pis": 0.0,
+    "cofins": 0.0,
+    "csll": 0.0,
+    "valor_liquido": 119398.38,
+    "total_pagar": 0.0
+  },
+  "texto_completo": "Nome/Razão Social\nVIRTU GNL S.A\nRG/Inscrição Estadual\nInscrição Municipal\nCPF/CNPJ/Documento\n19843-2\n04.493.999/0001-09\nBairro\nCALHAU\nLogradouro\nAV. AVICENCIA, 18\nComplemento\nLOJA 13-TERREO\nCEP/Cod.Postal\nSAO LUIS - MA\nE-mail\n65071-370\nTelefone\nCidade/País\nCod. IBGE\n2111300\nTOMADOR DE SERVIÇOS\nPM DE PASTOS BONS - MA\nDEPARTAMENTO MUNICIPAL DE TRIBUTOS\nNOTA FISCAL DE SERVIÇOS ELETRÔNICA - NFS-e\nInformações Fiscais\nExigibilidade do ISS\nLocal da Prestação\nExigível\nMunicípio de Incidência do ISS\nBALSAS-MA\nNúmero do Processo\nBALSAS - MA\nCompetência\nSérie do RPS\nData do RPS\n11/07/2025\nTipo do RPS\nNúmero do RPS\nOptante Simples Nacional\nTipo ISS\n2 - Não\n2 - Não\nRegime Especial Tributação\nIncentivo Fiscal\nNão Possui\n03 - Sobre Faturamento\nPara certificação da autenticidade acesse\nhttp://nfse.adtrcloud.com.br:8115/issweb,\nmenu consultas e informe os dados desta\nNFS-e.\nCódigo de Verificação de\n7903N0RC7YWTZ2XC4KDLYMY5CFSKFSK\n11/07/2025 às 15:57:16\nChave de Acesso\n438\nData e Hora de Emissão da NFS-...",
+  "data_vencimento": "11/07/2025"
+}

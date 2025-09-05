@@ -1,0 +1,30 @@
+{
+  "arquivo_original": "NÃO NF 32131 PX VIRTUGNL 03-07 ok.pdf",
+  "processado_em": "2025-08-26T01:06:02.711166",
+  "emissor": {
+    "nome": "Esta NFS-e foi assinada digitalmente",
+    "cnpj": "",
+    "endereco": "Prefeitura de Joinville",
+    "telefone": "",
+    "email": "",
+    "cep": "89221-901"
+  },
+  "cliente": {
+    "nome": "VIRTU GNL LTDA",
+    "cnpj": "",
+    "endereco": ""
+  },
+  "numero_nota": "30663",
+  "data_emissao": "03/07/2025",
+  "financeiro": {
+    "honorarios": 0.0,
+    "irrf": 0.0,
+    "pis": 0.0,
+    "cofins": 0.0,
+    "csll": 0.0,
+    "valor_liquido": 28382.72,
+    "total_pagar": 0.0
+  },
+  "texto_completo": "Esta NFS-e foi assinada digitalmente\nPrefeitura de Joinville\nSECRETARIA MUNICIPAL DA FAZENDA\nRPS nº 30663 série NFSE, emitido em 03/07/2025\n00000032131 / A1\nData e Hora da Emissão\n03/07/2025 17:07:35\nCompetência\n7/2025\nCódigo de Verificação\nFDMC-2FIS\nAvenida Hermann August Lepper, 10, Saguaçu,\nCEP: 89221-901 - JOINVILLE/SC\nNúmero / Série\nNota Fiscal Eletrônica de Serviços Municipais - NF-em\nPRESTADOR DE SERVIÇOS\nTOMADOR DE SERVIÇOS\nMA\nUF:\nSÃO LUÍS\nMunicípio:\nCALHAU\n65071-370\nBairro:\nAVENIDA AVICENIA, 18 - LOJA 13-TERREO\nEndereço:\nVIRTU GNL LTDA\nNome:\n04.493.999/0001-09\nCPF/CNPJ:\nSC\nUF:\nJOINVILLE\nMunicípio:\nBOM RETIRO\nBairro:\n89223-200\nCEP:\nPX AGENCIAMENTO DE SERVIÇOS S.A.\nItajuba, 768 - Sala 46\nEndereço:\nPX AGENCIAMENTO DE SERVIÇOS S.A.\nNome empresarial:\n208203\nInscrição Municipal:\n34.259.615/0001-59\nCPF/CNPJ:\nNome fantasia:\nCEP:\nInscrição Municipal:\nTr Transporte\nNome fantasia:\nPrestacao de servicos de Agenciamento de motoristas e ajudantes\nRetencao de IRRF de 1,5% de acordo com o art...",
+  "data_vencimento": "03/07/2025"
+}

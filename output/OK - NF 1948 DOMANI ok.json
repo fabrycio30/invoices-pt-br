@@ -1,0 +1,30 @@
+{
+  "arquivo_original": "OK - NF 1948 DOMANI ok.pdf",
+  "processado_em": "2025-08-26T01:06:02.738382",
+  "emissor": {
+    "nome": "Prefeitura Municipal de Taboão da Serra",
+    "cnpj": "09.568.038/0001-30",
+    "endereco": "Nota Fiscal Eletrônica de Serviços - NF-e",
+    "telefone": "",
+    "email": "contato@domaniservicos.com.br",
+    "cep": ""
+  },
+  "cliente": {
+    "nome": "VIRTU GNL S.A.",
+    "cnpj": "",
+    "endereco": ""
+  },
+  "numero_nota": "04",
+  "data_emissao": "11/06/2025",
+  "financeiro": {
+    "honorarios": 0.0,
+    "irrf": 0.0,
+    "pis": 0.0,
+    "cofins": 0.0,
+    "csll": 0.0,
+    "valor_liquido": 5463.63,
+    "total_pagar": 0.0
+  },
+  "texto_completo": "Prefeitura Municipal de Taboão da Serra\nNota Fiscal Eletrônica de Serviços - NF-e\nSecretaria  Municipal da Fazenda\n      1.948/NFE\n11/06/2025 09:52:11\nData e Hora de Emissão\nCódigo de Verificação\nNúmero da Nota/Série\nPágina 1\n32B8819DB58ADB7DABC4\n/ 2\nIE:\nIM:\nRazão Social DOMANI SERVICOS PREDIAIS LTDA\nAvenida Francisco Ettore Pedro Mari - Num: 1439\nEndereço\nBairro\nJardim Frei Galvão - CEP: 06.753-001\nTABOAO DA SERRA - SP                           Celular: (11)97589-2429\nMunicípio\n:\n:\n:\n:\n:\nCNPJ\n09.568.038/0001-30\n48946\nDOCUMENTO EMITIDO POR EPP OPTANTE DO SIMPLES NACIONAL\ncontato@domaniservicos.com.br\nE-mail\n:\nDados da Nota\n04.493.999/0001-09\nTOMADOR\nCNPJ\n:\n:\n:\n:\n:\nMunicípio\nSAO LUIS - MA\nCalhau - CEP: 65.071-370\nBairro\nEndereço\nAVENIDA AVICENIA - Num: 18 - Loja 13-terreo\nVIRTU GNL S.A.\nRazão Social\nmoura.neto@virtugnl.com\n:\nE-mail\nIM:\nIE:\nLocal de Prestação de Serviço\nEndereço Rua Funchal - Num: 129 - 8º ANDAR. Bairro: Vila Olímpia - CEP: 04.551-060\n:\nMunicipio SAO PAULO - SP\n:\nLocal d...",
+  "data_vencimento": "01/07/2025"
+}

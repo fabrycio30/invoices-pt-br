@@ -1,0 +1,77 @@
+{
+  "processados": 4,
+  "erros": 10,
+  "detalhes": [
+    {
+      "arquivo": "- OK NFe526_Virtu BLOCKC.pdf",
+      "status": "sucesso",
+      "dados_extraidos": 8
+    },
+    {
+      "arquivo": "NÃO NF 32131 PX VIRTUGNL 03-07 ok.pdf",
+      "status": "sucesso",
+      "dados_extraidos": 9
+    },
+    {
+      "arquivo": "OK - NF 1948 DOMANI ok.pdf",
+      "status": "sucesso",
+      "dados_extraidos": 9
+    },
+    {
+      "arquivo": "OK NF 20194 - MACHADO MEYER - OK.pdf",
+      "status": "erro",
+      "motivo": "Não foi possível extrair dados"
+    },
+    {
+      "arquivo": "OK NF 20195 - MACHADO MEYER OK.pdf",
+      "status": "erro",
+      "motivo": "Não foi possível extrair dados"
+    },
+    {
+      "arquivo": "OK NF 20196 - MACHADO MEYER OK.pdf",
+      "status": "erro",
+      "motivo": "Não foi possível extrair dados"
+    },
+    {
+      "arquivo": "OK NF 272 - BBRK ok.pdf",
+      "status": "erro",
+      "motivo": "Não foi possível extrair dados"
+    },
+    {
+      "arquivo": "OK NF 438 TAC VIRTU ok.pdf",
+      "status": "sucesso",
+      "dados_extraidos": 8
+    },
+    {
+      "arquivo": "OK NF. 27981 TOCANTINS ADVOGADOS - Abril 2025 ok.pdf",
+      "status": "erro",
+      "motivo": "Não foi possível extrair dados"
+    },
+    {
+      "arquivo": "OK NF. 28245 TOCANTINS ADVOGADOS - Maio 2025 ok.pdf",
+      "status": "erro",
+      "motivo": "Não foi possível extrair dados"
+    },
+    {
+      "arquivo": "OK NF. 28642 TOCANTINS ADVOGADOS - Junho 2025 ok.pdf",
+      "status": "erro",
+      "motivo": "Não foi possível extrair dados"
+    },
+    {
+      "arquivo": "OK NFSe_00020201_02751011 ok.pdf",
+      "status": "erro",
+      "motivo": "Não foi possível extrair dados"
+    },
+    {
+      "arquivo": "OK NFSe_00020202_02751011 ok.pdf",
+      "status": "erro",
+      "motivo": "Não foi possível extrair dados"
+    },
+    {
+      "arquivo": "OK NFSe_00020203_02751011 ok.pdf",
+      "status": "erro",
+      "motivo": "Não foi possível extrair dados"
+    }
+  ],
+  "timestamp": "2025-08-26T01:06:02.632083"
+}

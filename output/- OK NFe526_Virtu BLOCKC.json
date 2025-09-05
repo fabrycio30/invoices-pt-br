@@ -1,0 +1,30 @@
+{
+  "arquivo_original": "- OK NFe526_Virtu BLOCKC.pdf",
+  "processado_em": "2025-08-26T01:06:02.683471",
+  "emissor": {
+    "nome": "https://nfe.prefeitura.sp.gov.br/contribuinte/notaprint.aspx?nf=526&inscricao=62946170&email=1&SMS=0&returnurl=nota.aspx%3finscricao%3d6…",
+    "cnpj": "",
+    "endereco": "",
+    "telefone": "",
+    "email": "",
+    "cep": ""
+  },
+  "cliente": {
+    "nome": "",
+    "cnpj": "",
+    "endereco": ""
+  },
+  "numero_nota": "",
+  "data_emissao": "22/07/2025",
+  "financeiro": {
+    "honorarios": 0.0,
+    "irrf": 0.0,
+    "pis": 0.0,
+    "cofins": 0.0,
+    "csll": 0.0,
+    "valor_liquido": 0.0,
+    "total_pagar": 0.0
+  },
+  "texto_completo": " \n22/07/2025, 10:59\nUsuário: 34.037.072/0001-25 - NF-e - Nota Fiscal Eletrônica de Serviços - São Paulo\nhttps://nfe.prefeitura.sp.gov.br/contribuinte/notaprint.aspx?nf=526&inscricao=62946170&email=1&SMS=0&returnurl=nota.aspx%3finscricao%3d6…\n1/1\n\n",
+  "data_vencimento": "22/07/2025"
+}
